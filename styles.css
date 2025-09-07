@@ -1,0 +1,259 @@
+.full-web{
+    overflow-x: hidden;
+overflow-y: auto;
+}
+
+
+
+
+
+
+nav ul {
+    list-style: none;
+    justify-content: right;
+    display: flex;
+    gap: 3.2rem;
+    padding-right: 150px;
+    align-items: center;
+    white-space: nowrap;
+    font-family: 'Roboto', sans-serif;
+    color: rgb(94, 89, 89);
+    
+
+}
+
+
+.lgo {
+     width: 8%; 
+    align-items: center;
+
+
+}
+
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    background-color: white;
+    /* shadow visible hone ke liye */
+    box-shadow: 0 4px 6px rgba(0,0, 0, 0.20);
+    /* grey shade */
+    position: sticky;
+    top:2px;
+    z-index: 3;
+    padding:15px ;
+
+
+}
+
+.NIKE {
+    color: #ff8367;
+    align-items: center;
+    font-family: 'Robot', sans-serif;
+    gap: 200px;
+    display: flex;
+    
+
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    margin-left: 100px;
+    font-size: 25px}
+    .mainimg{
+        margin-left: 125px;
+    }
+    .mainsection{
+        display: flex;
+        gap: 125px;
+    }
+    h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+    font-size: 50px;
+    color: #363958;
+    padding: 0px;
+    margin: 0px;
+    font-weight: 500;
+    line-height: 1.2;
+}
+.orange{
+color: #ff8367;
+font-weight: bold;
+}
+.infinity{
+    font-weight: bold;
+}
+.maincontent{
+    margin-top: 120px;
+}
+.button{
+ background-color: #2135ce;
+    padding: 10px 30px;
+    border: none;
+    border-radius: .3rem;
+    color: #fff;
+    font-weight: 400;
+    line-height: 1.5;
+    cursor: pointer;
+}
+.button{
+    margin-top: 100px;
+}
+
+
+.container{
+    background-color: rgb(236, 234, 234);
+}
+
+ .casual{
+    font-family:'Ariel,helvetica,sen serif';
+    color: #363958;
+    font-size: 48px;
+    font-weight: bold;
+    margin-left: 8rem;
+} 
+.whitebox{
+    background-color:white;
+    border-radius: 40px;
+    width: 380px;
+
+}
+h3{
+    color: #363958;
+    font-family: 'roboto';
+    font-size:30px;
+}
+p{
+    color:black;
+    font-family: 'roboto';
+    font-size: 20px;
+}
+h4{
+    color: #ff8367;
+    font-size: 25px;
+    font-weight:bold;
+}
+.button2{
+    background-color: #2135ce;
+    
+    color: white;
+padding: 10px 30px;
+border: none;
+border-radius: 5px;
+
+}
+.Product{
+    display: flex;
+    justify-content: center;
+    gap:30px ;
+}
+.middle{
+  
+}
+.portion{
+    background-color: white;
+    width: 500px;
+    height: 200px;
+    border-radius: 30px;
+    display: flex;
+    margin-top: 50px;
+
+}
+
+.Find{
+    color: blue;
+    font-size: 15px;
+    font-family: sans-serif;
+    line-height: 50px;
+}
+
+.Everybody{
+    color: black;
+    font-size: 15px;
+    font-family: sans-serif;
+    line-height: 20px;
+    padding-top: 20px;
+}
+.boxcont{
+    margin-left: 100px;
+    margin-top: 30px;
+}
+.smallpic{
+    margin-top: 30px;
+}
+.jackpot{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+      background-color: rgb(214, 213, 213);
+}
+.placeholder{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #c4c1bf;
+}
+.lastwhitebox{
+     background-color: white;
+    width: 1000px;
+    height: 200px;
+    border-radius: 20px;
+    box-shadow: -11px 15px 34px -4px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    margin-top:50px;
+    margin-bottom: 30px;
+
+} 
+input{
+ padding: 10px 15px;
+    margin: 70px 30px 30px 70px;
+    text-align: left ;
+    width: 500px;
+
+
+}
+.subscribe{
+   background-color: #2135ce;
+    padding: 12px 10px;
+    border: none;
+    color: #fff;
+    font-weight: 400;
+    cursor: pointer;
+    margin-left: -55px;
+}
+.parent {
+    display: flex;
+    justify-content: center;
+    gap: 150px;
+
+
+
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 30px;
+}
+
+pre {
+    margin-top: 0px;
+    font-size: medium;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.div4 {
+    margin-top: 0px;
+}
+
